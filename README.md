@@ -1,46 +1,58 @@
 ![Babs Creations Banner](Babs%20Creations%20Banner.png)
-<br><br>
-<h2 align="center">👋 Hi, I’m BabsCreations4U</h2>
 
-💡 Creative Tech Consultant | Digital Strategist | Emerging App Builder  
-🎯 Focused on community impact, branding, and practical AI-powered solutions  
+# BabsCreations4U LLC
 
----
+### Creative Solutions. Custom Results.
 
-## 🚀 What I Do
-- Build digital solutions for businesses & nonprofits  
-- Create brand identities and content systems  
-- Develop ideas into apps, programs, and platforms  
-- Use AI tools to simplify real-world problems  
+**Barbra Nellons-Goins | Founder & Principal**
 
----
+Creative Technology Consultant · Full-Stack Developer · Digital Product Founder
 
-## 🧠 Current Focus
-- Learning and building with tech & app development  
-- Developing tools like CareCompass & Whisker Watch  
-- Growing my digital consulting brand
-- 🌱 I’m currently learning full-stack development with Color Coded Labs
----
+📍 Columbus, Ohio
 
-## 🔥 Project Highlights (In Progress)
-- 🐾 Whisker Watch – community pet tracking & reporting system  
-- 📱 CareCompass – life-management support tool
-- ⚖ Second Start - a re-entry life management app
-- 💲 GrantFinder - tool for discover local & national opportunities
-- 🎭 Rising Voices – youth empowerment through storytelling & tech
-- 🧟 Light of the living dead ministries - storytelling through cinematic video
+## About Me
 
----
+I bridge technology, creativity, business strategy and community impact. Through BabsCreations4U LLC, I develop practical digital solutions that help businesses, nonprofit organizations and underserved communities thrive.
 
-## 🌐 Let’s Connect
-- 📧 Email: msbgoins@gmail.com  
-- 💼 LinkedIn: www.linkedin.com/in/barbra-goins-4community
+## What I Do
 
----
+- Full-stack web application development
+- AI-assisted digital product development
+- Business and nonprofit technology consulting
+- Brand development and digital content creation
+- Civic technology and community resource systems
+- Workflow design and automation
 
-## ✨ Fun Fact
-I blend creativity, community, and technology to build solutions that actually make a difference. Hi there 👋
+## Featured Projects
 
+| Project | Purpose | Status |
+| --- | --- | --- |
+| Second Start | Reentry navigation and resource management | In development |
+| Whisker Watch | Community cat colony mapping and animal welfare | In development |
+| StoryPost-AI | AI-assisted content creation | Prototype |
+| [Portfolio-2026](https://github.com/msbgoins-design/Portfolio-2026) | Professional technology showcase | Modernization underway |
+| [Movie Rental Dashboard](https://github.com/msbgoins-design/movie-rental-dashboard) | Interactive data management | Academic showcase |
 
+## Technology Stack
 
+React · JavaScript · TypeScript · Node.js · Express · PostgreSQL · Prisma · Supabase · Firebase · Vite · Bootstrap · Tailwind CSS
 
+## Professional Development
+
+- Full-Stack Software Development — Color Coded Labs
+- IT Support — Per Scholas
+- Google AI Professional Certificate
+- Google AI Essentials
+- Google Prompting Essentials
+
+## Development Philosophy
+
+Purpose-driven technology. Accessible interfaces. Responsible AI integration. Secure development practices. Continuous learning.
+
+Unfinished applications are identified as prototypes or products under development.
+
+## Let's Connect
+
+- [GitHub](https://github.com/msbgoins-design)
+- [LinkedIn](https://linkedin.com/in/barbra-goins-4community)
+- Business inquiries: [babscreations4u@gmail.com](mailto:babscreations4u@gmail.com)
